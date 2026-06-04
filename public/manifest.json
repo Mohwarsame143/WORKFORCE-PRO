@@ -1,0 +1,23 @@
+{
+  "name": "WORKFORCE PRO",
+  "short_name": "WorkforcePro",
+  "description": "Complete Industrial Workforce Management Suite",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#060913",
+  "theme_color": "#f5c453",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

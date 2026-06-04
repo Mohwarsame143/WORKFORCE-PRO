@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Standard App Router configuration; do not force Turbopack root resolution.
 };
 
 export default nextConfig;

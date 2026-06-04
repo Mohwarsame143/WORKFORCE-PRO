@@ -1,26 +1,115 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #060913;
+  --foreground: #f8fafc;
+  
+  --card: #0c1020;
+  --card-foreground: #f8fafc;
+  
+  --primary: #f5c453;
+  --primary-foreground: #060913;
+  
+  --secondary: #162035;
+  --secondary-foreground: #f8fafc;
+  
+  --muted: #1e293b;
+  --muted-foreground: #94a3b8;
+  
+  --accent: #f5c453;
+  --accent-foreground: #060913;
+  
+  --destructive: #ef4444;
+  --destructive-foreground: #f8fafc;
+  
+  --border: rgba(245, 196, 83, 0.15);
+  --border-muted: rgba(255, 255, 255, 0.08);
+  --input: #1e293b;
+  --ring: #f5c453;
+  
+  --success: #10b981;
+  --warning: #f59e0b;
+  --info: #0ea5e9;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-border-muted: var(--border-muted);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
 }
+
+/* Custom scrollbars for a premium look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060913;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Premium card gradient background */
+.premium-card {
+  background: linear-gradient(135deg, rgba(12, 16, 32, 0.9) 0%, rgba(20, 28, 54, 0.9) 100%);
+  border: 1px solid rgba(245, 196, 83, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+}
+
+.premium-card:hover {
+  border-color: rgba(245, 196, 83, 0.25);
+  box-shadow: 0 4px 20px -2px rgba(245, 196, 83, 0.05);
+  transition: all 0.3s ease;
+}
+
+/* Status dots */
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.status-dot-success { background-color: var(--success); box-shadow: 0 0 8px var(--success); }
+.status-dot-warning { background-color: var(--warning); box-shadow: 0 0 8px var(--warning); }
+.status-dot-danger { background-color: var(--destructive); box-shadow: 0 0 8px var(--destructive); }
+.status-dot-info { background-color: var(--info); box-shadow: 0 0 8px var(--info); }
