@@ -35,7 +35,7 @@ interface MobileNavProps {
 }
 
 export default function MobileNav({ user }: MobileNavProps) {
-  const pathname = usePathname();
+  const pathname = usePathname() ?? "/";
   const [drawerOpen, setDrawerOpen] = useState(false);
 
   // Define mobile direct access tabs

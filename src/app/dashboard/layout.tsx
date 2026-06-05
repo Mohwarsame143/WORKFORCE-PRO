@@ -15,7 +15,7 @@ export default function DashboardLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const pathname = usePathname();
+  const pathname = usePathname() ?? "/";
   const [activeUser, setActiveUser] = useState<MockUser | null>(null);
   const [unreadCount, setUnreadCount] = useState(0);
 

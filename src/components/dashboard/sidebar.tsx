@@ -33,7 +33,7 @@ interface SidebarProps {
 }
 
 export default function Sidebar({ user }: SidebarProps) {
-  const pathname = usePathname();
+  const pathname = usePathname() ?? "/";
 
   // Navigation configurations based on role
   const workerNav = [
